@@ -1,1 +1,10 @@
 == jixiv Wiki ==
+歡迎來到jixiv Wiki。<br>
+<br>
+預計更新項目：<br>
+* [[Illustration and Manga|插畫、漫畫]]
+* [[Novel|小說]]
+* [[Rank|排行榜]]
+* [[Search|搜尋]]
+* [[User|用戶]]
+* [[Following|關注用戶的新作品]]
